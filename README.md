@@ -1,4 +1,4 @@
-Example configuration values (DO NOT COMMIT)
+Example configuration values
 - Hostname (example): example-host.local
 - SSH user (example): pi_user
 - Example password (replace immediately): <STRONG_PASSWORD>
